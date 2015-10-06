@@ -1,4 +1,5 @@
-## Operating System ##
+## Installation and Configuration ##
+### Operating System ###
 
 The frame work I created works with LAMP (Linux, Apache, MySQL, PHP). The easiest way to get up and running is to download and install VirtualBox (http:// http://www.virtualbox.org/wiki/Downloads) or VMWare Player (http:// www.vmware.com/go/downloadplayer) and obtain a virtual appliance. The appliance that I have used is the LAMP Stack Appliance from TurnKey (http://www.turnkeylinux.org/lamp). When you first boot the appliance you will be asked to set the system root and MySQL root passwords. You can access webmin and phpadmin by connecting to the server via a browser.
 
@@ -16,10 +17,10 @@ I'm working on switching all code to PDO for the MySQL queries but for the time 
 Always obtain the latest code from Git.  I make changes all the time and sometimes they are small fixes that I forget to document.
 ```
 #cd /var/www
-#git clone https://code.google.com/p/projectrf/ projectRF
+#git clone -b Stable-Version https://github.com/jamesedgejr/projectrf.git projectRF
 ```
 
-Change the ownership of the projectRF folder for security reasons but also to be able to create downloadable reports.
+Change the ownership of the projectrf folder for security reasons but also to be able to create downloadable reports.
 ```
 # chown -R www-data:www-data projectRF
 ```
@@ -52,6 +53,12 @@ Install Composer, a dependency manager for PHP.  https://getcomposer.org/
 ```
 # cd /var/www/projectRF
 # curl -sS https://getcomposer.org/installer | php
+#!/usr/bin/env php
+All settings correct for using Composer
+Downloading...
+
+Composer successfully installed to: /var/www/projectRF/composer.phar
+Use it: php composer.phar
 # mv composer.phar /usr/local/bin/
 ```
 
@@ -62,11 +69,11 @@ Valitron is a simple, minimal and elegant stand-alone validation library with NO
 ```
 # cd /var/www/projectRF
 # composer.phar require vlucas/valitron
-Using version ~1.2 for vlucas/valitron
-./composer.json has been updated
+Using version ^1.2 for vlucas/valitron
+./composer.json has been created
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
-  - Installing vlucas/valitron (v1.2.2)
+  - Installing vlucas/valitron (v1.2.3)
     Downloading: 100%
 
 Writing lock file
