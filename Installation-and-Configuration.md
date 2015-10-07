@@ -1,4 +1,3 @@
-## Installation and Configuration ##
 ### Operating System ###
 
 The frame work I created works with LAMP (Linux, Apache, MySQL, PHP). The easiest way to get up and running is to download and install VirtualBox (http:// http://www.virtualbox.org/wiki/Downloads) or VMWare Player (http:// www.vmware.com/go/downloadplayer) and obtain a virtual appliance. The appliance that I have used is the LAMP Stack Appliance from TurnKey (http://www.turnkeylinux.org/lamp). When you first boot the appliance you will be asked to set the system root and MySQL root passwords. You can access webmin and phpadmin by connecting to the server via a browser.
