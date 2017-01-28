@@ -83,9 +83,9 @@ Generating autoload filess
 
 ## Modify php.ini ##
 
-You may have to modify the php.ini file to accept larger upload file sizes, increase the maximum execution time, and max input variable acceptance. The default configuration allows for a total POST size of 16M, a max file upload size of 8M, a maximum execution size of only 30 seconds, and a max input (for GET/POST/COOKIE) of 1000 variables. This is insufficient for large scans that require a lot of parsing, report generation time, with a large number of hosts scanned.
+You may have to modify the _php.ini_ file to accept larger upload file sizes, increase the maximum execution time, and max input variable acceptance. The default configuration allows for a total POST size of 16M, a max file upload size of 8M, a maximum execution size of only 30 seconds, and a max input (for GET/POST/COOKIE) of 1000 variables. This is insufficient for large scans that require a lot of parsing, report generation time, with a large number of hosts scanned.
 
-The variables post\_max\_size (line 674), upload\_max\_filesize (line 802), max\_execution\_time (line 386), max\_input\_time (line 396) and memory\_limit (line 407) should be modified to allow for larger XML files.  max\_input\_vars (line 403) should be changed from 1000 to something larger like 10000.  If this is not modified the scripts will quietly stop at 1000.
+The variables _post\_max\_size_ (line 660), _upload\_max\_filesize_ (line 809), _max\_execution\_time_ (line 372), _max\_input\_time_ (line 382) and _memory\_limit_ (line 393) should be modified to allow for larger XML files.  _max\_input\_vars_ (line 403) should be changed from 1000 to something larger like 10000.  If this is not modified the scripts will **quietly** stop at 1000.
 
 All of these settings can be found in the following section of the php.ini file.
 ```
@@ -93,7 +93,7 @@ All of these settings can be found in the following section of the php.ini file.
  ; Resource Limits ;
  ;;;;;;;;;;;;;;;;;;;
 ```
-By default the VIM install on the appliance does not show line numbers.  When you first enter VIM you should enter a colon (:) and hit enter. Then type the command set number and hit enter. You will now have line numbers. Google is your friend for finding out how to use VIM.
+By default the VIM install on the appliance does not show line numbers.  When you first enter _Vim_ you should enter a colon (:) and hit enter. Then type the command _set number_ and hit enter. You will now have line numbers. Google is your friend for finding out how to use _Vim_.
 `#vim /etc/php5/apache2/php.ini `
 I set each file size value and memory limit to 1G and the execution time to 1800 (30 minutes). I’ve parsed 1G WebInspect and AppDetective files that large without issue.
 Restart the Apache webserver to load the modified php.ini file
