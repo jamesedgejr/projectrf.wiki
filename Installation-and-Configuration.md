@@ -9,6 +9,8 @@ Once the virtual appliance is setup you will need to install some additional pac
 #apt-get autoremove 
 #apt-get -y install php-db php5-gd php5-xsl
 ```
+You haven't made any modifications to any confirgiration files so select _install the package maintainer's version_ each time it is asked.  
+```
 I'm working on switching all code to PDO for the MySQL queries but for the time being you still need php-db.
 
 ## Download Latest Version ##
@@ -68,15 +70,15 @@ Valitron is a simple, minimal and elegant stand-alone validation library with NO
 ```
 # cd /var/www/projectRF
 # composer.phar require vlucas/valitron
-Using version ^1.2 for vlucas/valitron
+Do not run Composer as root/super user! See https://getcomposer.org/root for details
+Using version ^1.3 for vlucas/valitron
 ./composer.json has been created
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
-  - Installing vlucas/valitron (v1.2.3)
-    Downloading: 100%
-
+Package operations: 1 install, 0 updates, 0 removals
+  - Installing vlucas/valitron (v1.3.1) Downloading: 100%
 Writing lock file
-Generating autoload files
+Generating autoload filess
 ```
 
 ## Modify php.ini ##
